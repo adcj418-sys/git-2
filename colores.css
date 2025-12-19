@@ -2,7 +2,8 @@
             --color--bordecuadros:#ffd8be;
         }
         :root{
-            --color--fondopadre:#143252;
+            --color--fondopadre.;
+            
         }
         :root{
             --color--fondodescripcion:#24578f;
