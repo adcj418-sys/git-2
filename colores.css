@@ -1,0 +1,212 @@
+  :root{
+            --color--bordecuadros:#ffd8be;
+        }
+        :root{
+            --color--fondopadre:#143252;
+        }
+        :root{
+            --color--fondodescripcion:#24578f;
+        }
+        :root{
+            --color--fondobotoncomida:#c6ac8f;
+        }
+        :root{
+            --color--letratitulo:#fcca46;
+        }
+        :root{
+            --color--letraprecio:#a7c957;
+        }
+        :root{
+            --color--letra:#ffd8be;
+        }
+        :root{
+            --color--fondobody: #000000 ;
+        }
+        :root{
+            --color--letrabotoncomida:#9d0208;
+        }
+        :root{
+            --color--letracarrito:#583101;
+        }
+        :root{
+            --color--letramaleta:#132a13;
+        }
+        .fuentetitulo{
+            font-family: "Playwrite NO", cursive;
+            font-size: medium;
+        }
+        .fuentetotal{
+            font-family: "Nunito Sans", sans-serif; 
+            font-size: medium;
+        }
+        .iconocarrito{ 
+            font-size: x-large;
+        }
+        body{
+            background-color:var(--color--fondobody);
+        }
+        .padre{
+            width: 1200px;
+            height: 500px;
+            border: 1px solid var(--color--bordecuadros) ; 
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color:var(--color--fondopadre) ;
+        }
+        .imgdiv{
+            width: 35%;
+            height: 85%;
+            border: 1px solid var(--color--bordecuadros);
+            border-radius: 30%;
+        }
+        .imggrande{
+            width: 100%;
+            height: 100%;
+            border-radius: 30%;
+        }
+        .descripcion{
+            width: 55%;
+            height: 85%;
+            border: 1px solid var(--color--bordecuadros);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: var(--color--fondodescripcion);
+        }
+        .datos{
+            height: 49%;
+            width: 100%;
+            border: 0px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items:center ;
+            color: var(--color--letra);
+        }
+        .precio{
+            margin: 0px;
+            color: var(--color--letraprecio);
+            width: 95%;
+        }
+        .m{
+            margin: 0px;
+        }
+        p{
+            margin: 0px;
+            width: 95%;
+        }
+        .p1{
+            margin: 0px ;
+            color:var(--color--letratitulo) ;
+            width: 95%;
+        }
+        .botones{
+            height: 49%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content:space-evenly;
+        }
+        .contenedorpedido{
+            height: 63%;
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .divcomida{
+            border: 0px ;
+            height: 40%;
+            width: 43%;
+        }
+        .botoncomida{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            height: 100%;
+            width: 100%;;
+            background-color: var(--color--fondobotoncomida);
+            color:var(--color--letrabotoncomida) ;
+        }
+        .imgcomida{
+            height: 90%;
+            width: 22%;
+            border-radius: 1%;
+        }
+        .carrito{
+            height: 33%;
+            width: 70%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .divbotonescarrito{
+            border: 0px ;
+            height: 80%;
+            width: 37%;
+        }
+        .botonescarrito{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            height: 100%;
+            width: 100%;
+            background-color: var(--color--fondobotoncomida);
+            color: var(--color--letracarrito);
+            font-size: larger;
+        }
+        .carritoverde{
+            color:var(--color--letramaleta) ;
+            background-color: var(--color--letraprecio) ;
+        }
+        .pcarrito{
+            width: 80%;
+            height: auto;
+        }
+        @media screen and (max-width:450px){
+            .padre{
+                width: 100%;
+                height: 1100px;
+                flex-direction: column;
+            }
+            .imgdiv{
+                width: 70%;
+                height: 20%;
+            }
+            .descripcion{
+                width: 80%;
+                height: 70%;
+            }
+            .datos{
+                height: 30%;
+            }
+            .botones{
+                height: 55%;
+            }
+            .contenedorpedido{
+                flex-wrap: nowrap;
+                flex-direction: column;
+            }
+            .divcomida{
+                height: 18%;
+                width: 90%;
+            }
+            .imgcomida{
+                height: 80%;
+                width: 28%;
+            }
+            .carrito{
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+            }
+            .divbotonescarrito{
+                width: 80%;
+                height: 30%;
+            }
+            
+        }
